@@ -4,45 +4,45 @@
 
 const certifications = [
   {
-    name: "Bootcamp Desarrollo de software basado en agentes con Kiro",
-    category: "Desarrollo",
-    description: "Bootcamp especializado en desarrollo de software utilizando agentes de inteligencia artificial con Kiro.",
-    link: "https://codigofacilito.com"
+    name: "Wadhwani",
+    category: "Soft Skills",
+    description: "Habilidades para el trabajo - JobRise",
+    link: "wadhwani.pdf"
   },
   {
-    name: "The Complete Python Bootcamp From Zero to Hero in Python",
-    category: "Desarrollo",
-    description: "Curso completo de Python desde los fundamentos hasta temas avanzados, incluyendo programación orientada a objetos y proyectos reales.",
-    link: "https://www.udemy.com"
+    name: "Wadhwani",
+    category: "Soft Skills",
+    description: "Habilidades para el Trabajo",
+    link: "wadhwani.pdf"
   },
   {
-    name: "Programación profesional desde cero",
-    category: "Desarrollo",
-    description: "Curso de programación profesional que cubre los fundamentos esenciales para desarrolladores desde nivel principiante.",
-    link: "https://www.udemy.com"
-  },
-  {
-    name: "Probabilidad y Estadística",
+    name: "ALEKZ",
     category: "Data",
-    description: "Curso de fundamentos de probabilidad y estadística aplicada, herramienta clave para el análisis de datos.",
-    link: "https://alekz.com"
+    description: "Probabilidad y Estadística",
+    link: "Alekz.pdf"
   },
   {
-    name: "Habilidades para el Trabajo",
-    category: "Soft Skills",
-    description: "Programa de desarrollo de competencias laborales esenciales para el entorno profesional moderno.",
-    link: "https://www.wadhwani-foundation.org"
+    name: "UDEMY",
+    category: "Desarrollo",
+    description: "Programación profesional desde cero",
+    link: "https://www.udemy.com"
   },
   {
-    name: "Habilidades para el trabajo - JobRise",
-    category: "Soft Skills",
-    description: "Programa JobRise enfocado en habilidades prácticas para la inserción y desarrollo en el mercado laboral.",
-    link: "https://www.wadhwani-foundation.org"
+    name: "UDEMY",
+    category: "Desarrollo",
+    description: "The Complete Python Bootcamp From Zero to Hero in Python",
+    link: "https://www.udemy.com"
   },
   {
-    name: "Hackathon AI con Kiro powered by AWS",
+    name: "CódigoFacilito",
+    category: "Desarrollo",
+    description: "Bootcamp Desarrollo de software basado en agentes con Kiro",
+    link: "Bootcamp.pdf"
+  },
+  {
+    name: "CódigoFacilito",
     category: "IA",
-    description: "Participación en hackathon de inteligencia artificial utilizando Kiro con infraestructura de Amazon Web Services.",
-    link: "https://codigofacilito.com"
+    description: "Hackathon AI con Kiro powered by AWS",
+    link: "Hackaton.pdf"
   }
 ];
